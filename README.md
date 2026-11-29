@@ -4,13 +4,13 @@
 > Record a browser workflow once, turn it into a reusable sub-skill.
 
 <p align="center">
-  <img src="docs/banner.png" alt="skill-forge · 重复的网页操作，录一遍就自动" width="100%">
+  <a href="https://github.com/yysws5566/skill-forge/raw/main/docs/demo.mp4"><img src="docs/banner.png" alt="skill-forge · 重复的网页操作，录一遍就自动" width="100%"></a>
 </p>
 
 <p align="center">
-  <video src="https://github.com/yysws5566/skill-forge/raw/main/docs/demo.mp4" controls muted playsinline width="100%"></video>
+  <a href="https://github.com/yysws5566/skill-forge/raw/main/docs/demo.mp4"><b>▶ 点击播放演示视频</b></a>
   <br>
-  <sub>功能示意动画（非录屏），带配音 · <a href="https://github.com/yysws5566/skill-forge/blob/main/docs/demo.mp4">视频打不开就点这里</a></sub>
+  <sub>功能示意动画（非录屏），带配音</sub>
 </p>
 
 ## 六步流程
