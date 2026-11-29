@@ -10,7 +10,7 @@
 <p align="center">
   <video src="https://github.com/yysws5566/skill-forge/raw/main/docs/demo.mp4" controls muted playsinline width="100%"></video>
   <br>
-  <sub>功能示意动画（非录屏），37 秒 · <a href="https://github.com/yysws5566/skill-forge/blob/main/docs/demo.mp4">视频打不开就点这里</a></sub>
+  <sub>功能示意动画（非录屏），带配音 · <a href="https://github.com/yysws5566/skill-forge/blob/main/docs/demo.mp4">视频打不开就点这里</a></sub>
 </p>
 
 ## 六步流程
