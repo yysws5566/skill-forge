@@ -63,3 +63,7 @@ run.mjs 找不到元素 → 退出码 3 + 提示 → `manage.mjs fail --link X -
 - **已实测（离线全链，2026-10-31）**：样例源表+样例录制 → 唯一键/直贴/分列/公式全部识别 → 人工确认定稿 → build 生成子包 → 子包 `--source` 预览输出正确；台账 生成/标失败/重生成升版 闭环也验过。自测：`python -I test/run_offline_test.py`（7 断言）+ `node test/run_node_test.mjs`（8 断言），从干净状态开箱即跑。
 - **待现场联调（需要真实后台和在线表格）**：record.mjs 的浏览器会话、定位库回放、act.js 合成粘贴在各家在线表格的命中情况。第一次对某在线表格跑通后，把适配结论记进 references/。
 - 参考项目结论（千问/Kimi 插件、browser-use、Skyvern、Stagehand、Chrome DevTools Recorder、影刀各自借了什么）：`references/参考项目笔记.md`
+
+## 免责与许可
+
+本 skill 按「现状」提供（MIT 许可）；作者不对使用效果作任何担保，亦不承担因使用或无法使用造成的任何损失与责任，禁止用于违法违规用途。完整免责声明与 MIT 许可证全文见 [免责声明.md](免责声明.md)。
